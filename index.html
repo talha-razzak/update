@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#310006">
+  <meta name="description" content="Meridian Mystics — discover your signature fragrance.">
+  <title>Meridian Mystics — The Night Treasure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="stage" id="home">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#home">Meridian<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a class="active" href="#about">ABOUT</a>
+        <a href="#shop">SHOP</a>
+        <a href="#product">PRODUCT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="top-actions">
+        <button class="round-action" id="share" aria-label="Share page"><svg viewBox="0 0 24 24"><path d="M12 16V3m0 0L7 8m5-5 5 5M5 13v7h14v-7"/></svg></button>
+        <button class="round-action" id="bookmark" aria-label="Save fragrance"><svg viewBox="0 0 24 24"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z"/></svg></button>
+        <button class="mobile-menu" id="menu" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <section class="hero" id="about">
+      <div class="ghost-flower" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-copy">
+        <p class="overline">MERIDIAN MYSTICS · SIGNATURE COLLECTION</p>
+        <h1 id="hero-title">THE<br>NIGHT<br>TREASURE</h1>
+        <p class="description"><span></span><b id="hero-desc">The Night Treasure Parfum embodies a<br class="desktop"> new facet of love.</b></p>
+      </div>
+
+      <div class="product-stage" id="product">
+        <div class="spotlight"></div>
+        <div class="bottle-shadow"></div>
+        <div class="perfume">
+          <div class="flower-cap">
+            <i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i><i class="petal p4"></i><i class="petal p5"></i><i class="petal p6"></i>
+            <div class="gold-core"></div><div class="cap-stem"></div>
+          </div>
+          <div class="neck"></div>
+          <div class="bottle">
+            <div class="glass-reflection"></div>
+            <div class="bottle-label"><small>MERIDIAN</small><strong id="bottle-name">NOIR<br>ÉDITION</strong><span>PARFUM</span></div>
+          </div>
+          <div class="reflection"></div>
+        </div>
+      </div>
+
+      <aside class="product-details">
+        <span class="detail-label">Details</span>
+        <strong class="price" id="price">₹2,499</strong>
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <span class="volume" id="volume">50 ml</span>
+        <button class="add-button" id="add-cart">Add to Cart <span>+</span></button>
+        <p class="cart-feedback" id="feedback" aria-live="polite"></p>
+      </aside>
+    </section>
+
+    <section class="selector-wrap" id="shop" aria-label="Choose a fragrance">
+      <div class="selector-line"></div>
+      <div class="selector" id="selector">
+        <button class="scent active" data-id="0"><span class="dot"></span><b>NOIR ÉDITION</b></button>
+        <button class="scent" data-id="1"><span class="dot"></span><b>ROSE AFTER HOURS</b></button>
+        <button class="scent" data-id="2"><span class="dot"></span><b>AMBER VELVET</b></button>
+      </div>
+    </section>
+
+    <footer class="bottom-note" id="contact"><span>CRAFTED TO LEAVE AN IMPRESSION</span><span>COMPLIMENTARY SHIPPING ABOVE ₹1,499</span></footer>
+    <div class="toast" id="toast"></div>
+  </main>
+</body>
+</html>
